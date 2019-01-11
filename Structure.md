@@ -20,6 +20,18 @@ The SCSS structure fits the HTML structure. Elements are mostly definied in the 
 
 ## JavaScript
 
+The JavaScript structure also mainly fits the HTML structure. Global variables are defined at the top. Each section starts with its `init` function. Private helper methods and HTML template strings are at the bottom of the document. Most sections are seperated by `//--` comments.
+
+* global variables
+* window onload listener (starting all `init` functions)
+* image loading section
+* general button listeners and functions
+* main page listeners and functions
+* source tab listeners and functions
+* ~demo tab listeners and functions~ (not existent but would be here)
+* helpers
+* constant HTML templates
+
 ## Setup
 
 `clickimage-generator` was developed using
