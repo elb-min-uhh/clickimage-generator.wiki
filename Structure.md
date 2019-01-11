@@ -32,6 +32,12 @@ The JavaScript structure also mainly fits the HTML structure. Global variables a
 * helpers
 * constant HTML templates
 
+## clickimage.js
+
+For this generator it was easier to rebuild necessary parts of the clickimage.js than to edit it. Thus the pin styles were done from scratch in the `generator.scss` using CSS only and no external fonts.
+
+The clickimage.js itself is really only used to create a working `Demo` and to parse the `data-pins` values when importing source code. Everything else was recreated. So when searching for anything to edit you will have to check the generator files rather the the clickimage.js files in the assets.
+
 ## Setup
 
 `clickimage-generator` was developed using
