@@ -47,8 +47,6 @@ The clickimage.js itself is really only used to create a working `Demo` and to p
 JavaScript linting
 * [Live Sass Compiler](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass) -
 Compiling Sass/Scss on the fly
-* (optional) [Coverage Gutters](https://marketplace.visualstudio.com/items?itemName=ryanluker.vscode-coverage-gutters) -
-display test coverage in VSCode
 
 Also `node.js v10.5.0` or greater was set up with the following global packages:
 
