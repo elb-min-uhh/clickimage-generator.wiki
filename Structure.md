@@ -5,7 +5,18 @@ The `clickimage.js` is mainly used for the `Demo` tab and source code import. Ad
 
 ## HTML
 
+The HTML structure is really basic. All necessary blocks are commented. Additional HTML is appended from the JavaScript. Please check the [JavaScript structure](#JavaScript).
+
 ## CSS
+
+The SCSS structure fits the HTML structure. Elements are mostly definied in the order they appear in the DOM. General definitions are at the top.
+
+* scss imports
+* color definitions
+* font definitions
+* general elements (`*`, `html`, `body`...)
+* structure elements (`.wrap`, `.page`, `.heading`, `.footer`...)
+* rest fitting the HTML structure (`.image_wrap`, `.general_buttons`, `.general_edit`, `.edit_con`, `.source_con`, `.demo_con`)
 
 ## JavaScript
 
